@@ -3269,14 +3269,14 @@
   },
   "jorf": {
    "coverage_from": "2026-07-01",
-   "latest_bundle": "JORF_20261229-010411.tar.gz",
-   "count": 13982
+   "latest_bundle": "JORF_20261230-032301.tar.gz",
+   "count": 14136
   },
   "market": {
    "oat10": {
-    "value": 4.7139,
-    "prev_close": 4.7114,
-    "time": "2026-12-29T14:52:27+01:00",
+    "value": 4.7499,
+    "prev_close": 4.7085,
+    "time": "2026-12-30T14:05:12+01:00",
     "symbols": [
      "FR10Y-FR"
     ],
@@ -3287,9 +3287,9 @@
     "url": "https://www.cnbc.com/quotes/FR10Y-FR"
    },
    "spread": {
-    "value": 142.66,
-    "prev_close": 145.89,
-    "time": "2026-12-29T14:52:27+01:00",
+    "value": 145.54,
+    "prev_close": 142.44,
+    "time": "2026-12-30T14:05:12+01:00",
     "symbols": [
      "FR10Y-FR",
      "DE10Y-DE"
@@ -3306,43 +3306,43 @@
  "status": {
   "history": {
    "ok": true,
-   "fetched_at": "2026-12-29T13:52:15+00:00",
+   "fetched_at": "2026-12-30T13:04:58+00:00",
    "error": null
   },
   "government": {
    "ok": true,
-   "fetched_at": "2026-12-29T13:52:15+00:00",
+   "fetched_at": "2026-12-30T13:04:58+00:00",
    "error": null
   },
   "officials_errors": [],
   "officials": {
    "ok": true,
-   "fetched_at": "2026-12-29T13:52:22+00:00",
+   "fetched_at": "2026-12-30T13:05:05+00:00",
    "error": null
   },
   "budgets": {
    "ok": true,
-   "fetched_at": "2026-12-29T13:52:22+00:00",
+   "fetched_at": "2026-12-30T13:05:05+00:00",
    "error": null
   },
   "reference": {
    "ok": true,
-   "fetched_at": "2026-12-29T13:52:24+00:00",
+   "fetched_at": "2026-12-30T13:05:08+00:00",
    "error": null
   },
   "figures": {
    "ok": true,
-   "fetched_at": "2026-12-29T13:52:27+00:00",
+   "fetched_at": "2026-12-30T13:05:13+00:00",
    "error": null
   },
   "jorf": {
    "ok": true,
-   "fetched_at": "2026-12-29T13:53:41+00:00",
+   "fetched_at": "2026-12-30T13:05:48+00:00",
    "error": null
   },
   "market": {
    "ok": true,
-   "fetched_at": "2026-12-29T13:52:28+00:00",
+   "fetched_at": "2026-12-30T13:05:13+00:00",
    "error": null
   }
  },
@@ -3360,7 +3360,7 @@
    "to": "Christine Lavarde"
   }
  ],
- "generated_at": "2026-12-29T13:53:41+00:00",
+ "generated_at": "2026-12-30T13:05:48+00:00",
  "checks": [
   {
    "name": "Collecte « history »",
@@ -3444,7 +3444,7 @@
    "name": "Journal officiel récent (≤ 4 jours)",
    "ok": true,
    "level": "ok",
-   "detail": "dernier numéro lu : 2026-12-29"
+   "detail": "dernier numéro lu : 2026-12-30"
   },
   {
    "name": "Wikipédia à jour du dernier décret de composition du Gouvernement",
@@ -3462,13 +3462,13 @@
    "name": "Cours de marché « oat10 » de moins de 4 jours",
    "ok": true,
    "level": "ok",
-   "detail": "cours du 2026-12-29T14:52:27+01:00"
+   "detail": "cours du 2026-12-30T14:05:12+01:00"
   },
   {
    "name": "Cours de marché « spread » de moins de 4 jours",
    "ok": true,
    "level": "ok",
-   "detail": "cours du 2026-12-29T14:52:27+01:00"
+   "detail": "cours du 2026-12-30T14:05:12+01:00"
   }
  ]
 }
